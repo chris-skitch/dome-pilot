@@ -1,0 +1,18 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/
+xcuserdata/
+__pycache__/
+*.pyc
+.venv/
+build/
+*.apk
+
+# Screen and video recordings: large, and they can show a private home
+docs/appstore/video/*.mp4
+docs/appstore/video/*.mov
+
+# Header artwork working files (not published)
+docs/appstore/header/
