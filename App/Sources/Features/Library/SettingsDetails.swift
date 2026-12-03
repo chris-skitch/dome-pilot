@@ -370,8 +370,14 @@ struct AboutView: View {
                            identifier: "about.guides")
                 WebLinkRow(title: "Report a problem or suggest an idea", symbol: "exclamationmark.bubble",
                            url: AppLinks.reportProblem, identifier: "about.reportProblem")
+                WebLinkRow(title: "Source code on GitHub", symbol: "chevron.left.forwardslash.chevron.right",
+                           url: AppLinks.sourceCode, identifier: "about.sourceCode")
             } footer: {
-                Text("These open in your browser. Reporting a problem needs a free GitHub account.")
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("These open in your browser. Reporting a problem needs a free GitHub account.")
+                    Text("Dome Pilot is open source under the MIT licence. The name and icon are not covered.")
+                        .accessibilityIdentifier("about.licence")
+                }
             }
         }
         .tabBarScrollClearance()

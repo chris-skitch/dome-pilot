@@ -1,11 +1,12 @@
 import SwiftUI
 
-/// The app's pages on the web: guides, the privacy policy, and where to report a problem.
+/// The app's pages on the web: guides, the privacy policy, the source code, and where to report a problem.
 enum AppLinks {
     static let guides = URL(string: "https://chris-skitch.github.io/dome-pilot/")!
     static let gettingStarted = URL(string: "https://chris-skitch.github.io/dome-pilot/getting-started")!
     static let troubleshooting = URL(string: "https://chris-skitch.github.io/dome-pilot/troubleshooting")!
     static let privacy = URL(string: "https://chris-skitch.github.io/dome-pilot/privacy")!
+    static let sourceCode = URL(string: "https://github.com/chris-skitch/dome-pilot")!
     static let reportProblem = URL(string: "https://github.com/chris-skitch/dome-pilot/issues/new/choose")!
 }
 

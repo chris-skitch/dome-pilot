@@ -443,6 +443,13 @@ final class LibraryUITests: XCTestCase {
         about.tap()
         XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label CONTAINS 'independent app'")).firstMatch.waitForExistence(timeout: 5))
         snap("52-about")
+        // The source code link and the licence line sit at the bottom.
+        let source = app.descendants(matching: .any)["about.sourceCode"].firstMatch
+        scrollTo(source, in: app.collectionViews.firstMatch)
+        XCTAssertTrue(source.exists, "no source code link")
+        XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label CONTAINS 'MIT licence'")).firstMatch.exists,
+                      "no licence line")
+        snap("52b-about-bottom")
     }
 
     @MainActor
