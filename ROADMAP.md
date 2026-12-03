@@ -15,7 +15,9 @@ and Shortcuts, and a pretend model.
 - **Live Activity** while connected: battery and connection on the Lock Screen and in
   the Dynamic Island.
 - **Siri uses your model's name**, with more ways to say each phrase ("Tell Dome Pilot to
-  shake your head", "Check the battery on Artoo in Dome Pilot").
+  play Giggle", "Check the battery on Artoo in Dome Pilot").
+- **Open source:** the code is on GitHub under the MIT licence, linked from Settings →
+  About.
 - Fixes from people using 1.0.
 
 ## Later

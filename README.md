@@ -1,12 +1,33 @@
-# Dome Pilot
+<p align="center">
+  <img src="docs/images/icon.png" width="128" height="128" alt="Dome Pilot app icon">
+</p>
 
-An iPhone and iPad app for driving and playing with the **De Agostini R2-D2 build-up
-model** over your own Wi-Fi. Drive it, turn the dome, watch its camera, play its sounds,
-run its built-in actions and string them together into sequences.
+<h1 align="center">Dome Pilot</h1>
 
-[Download on the App Store](https://apps.apple.com/app/dome-pilot/id6838233662) ·
-[Support and privacy](https://chris-skitch.github.io/dome-pilot/) ·
-[Report a problem](https://github.com/chris-skitch/dome-pilot/issues)
+<p align="center">
+  An iPhone and iPad app for driving and playing with the <b>De Agostini R2-D2 build-up model</b>
+  over your own Wi-Fi.
+</p>
+
+<p align="center">
+  <a href="https://apps.apple.com/app/dome-pilot/id6838233662"><img src="docs/images/download-on-the-app-store.svg" height="44" alt="Download on the App Store"></a>
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/chris-skitch/dome-pilot" alt="Licence: MIT"></a>
+  <img src="https://img.shields.io/badge/iOS-17%2B-blue" alt="iOS 17 or later">
+  <a href="https://github.com/chris-skitch/dome-pilot/releases"><img src="https://img.shields.io/github/v/release/chris-skitch/dome-pilot" alt="Latest release"></a>
+</p>
+
+<p align="center">
+  <a href="https://chris-skitch.github.io/dome-pilot/">Guides and support</a> ·
+  <a href="ROADMAP.md">Roadmap</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="https://github.com/chris-skitch/dome-pilot/issues">Report a problem</a>
+</p>
+
+Drive it, turn the dome, watch its camera, play its sounds, run its built-in actions and
+string them together into sequences.
 
 <p>
   <img src="docs/appstore/iphone/01-drive.png" width="200" alt="Driving screen">
@@ -23,10 +44,20 @@ run its built-in actions and string them together into sequences.
 - Plays the model's 19 built-in sounds and runs its actions (arms, lights, displays,
   projectors, patrol, dance).
 - Builds and loops sequences of sounds and actions.
-- Siri and Shortcuts: "Play Giggle with Dome Pilot", "Check the battery on Artoo in Dome Pilot".
-- Battery widget for the Home Screen and Lock Screen, and a Live Activity while connected
-  (1.1).
+- Siri and Shortcuts: "Play Giggle with Dome Pilot", "Tell Dome Pilot to play Giggle",
+  "Check the battery on Artoo in Dome Pilot".
 - A pretend model, so the whole app can be tried without one.
+
+New in 1.1 (coming soon): a battery widget for the Home Screen and Lock Screen, and a
+Live Activity in the Dynamic Island and on the Lock Screen while you're connected.
+
+<p>
+  <img src="docs/images/widget-connected.png" width="180" alt="Battery widget on the Home Screen: Artoo, 80%, Connected">
+  <img src="docs/images/island-compact.png" width="240" alt="Dynamic Island showing a small dome and 80%">
+</p>
+<p>
+  <img src="docs/images/live-activity-lock.png" width="440" alt="Live Activity on the Lock Screen: Artoo, Connected, 80%">
+</p>
 
 Everything stays on your network. There is no account, no server and no tracking.
 
@@ -85,6 +116,11 @@ control could be lost (finger lifted, app in the background, connection dropped)
 starts driving on its own, and refuses a short list of debug commands that bypass the
 drive path. Please keep those rules if you build on this code; they are listed in the
 protocol document.
+
+## Roadmap and changes
+
+What's planned is in [ROADMAP.md](ROADMAP.md), and what changed in each version is in
+[CHANGELOG.md](CHANGELOG.md).
 
 ## Contributing
 
