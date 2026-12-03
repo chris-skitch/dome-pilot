@@ -47,6 +47,8 @@ The pictures show the app's built-in demo, which works without the model.
 - Works on your home Wi-Fi (2.4 GHz) or connected straight to the model
 - Step-by-step set-up with pictures of which button to press and which light to watch
 - [Siri and Shortcuts](siri-and-shortcuts)
+- [A battery widget and Live Activity](widget-and-live-activity), so you can see your
+  model's battery without opening the app
 - A built-in demo, so you can try it without the model
 - No account, no ads, no tracking
 
@@ -58,10 +60,11 @@ The pictures show the app's built-in demo, which works without the model.
 
 ## Help
 
-- <img src="images/icons/actions.svg" width="18" height="18" alt="" style="vertical-align: middle"> [Roadmap](roadmap): what's next
+- <img src="images/icons/actions.svg" width="18" height="18" alt="" style="vertical-align: middle"> [Roadmap](roadmap): what's new and what's next
 - <img src="images/icons/wifi.svg" width="18" height="18" alt="" style="vertical-align: middle"> [Getting started](getting-started)
 - <img src="images/icons/drive.svg" width="18" height="18" alt="" style="vertical-align: middle"> [Using Dome Pilot](using-dome-pilot)
 - <img src="images/icons/siri.svg" width="18" height="18" alt="" style="vertical-align: middle"> [Siri and Shortcuts](siri-and-shortcuts)
+- <img src="images/icons/battery.svg" width="18" height="18" alt="" style="vertical-align: middle"> [Battery widget and Live Activity](widget-and-live-activity)
 - <img src="images/lights/green.svg" width="18" height="18" alt="" style="vertical-align: middle"> [Lights and buttons](lights-and-buttons)
 - <img src="images/icons/help.svg" width="18" height="18" alt="" style="vertical-align: middle"> [Troubleshooting](troubleshooting)
 - <img src="images/icons/help.svg" width="18" height="18" alt="" style="vertical-align: middle"> [Support and feedback](support)

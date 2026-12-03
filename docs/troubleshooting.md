@@ -75,6 +75,14 @@ mode it's set to, not that it's connected.
 About a minute after you unplug the charger, it rejoins your Wi-Fi by itself and Dome
 Pilot can find it again.
 
+## The widget shows an old number
+
+The widget shows the battery from the last time Dome Pilot was connected. A grey light and
+"Last seen" mean the number may be out of date. Open Dome Pilot and connect to your model
+to update it. If the widget says "Connect in Dome Pilot", the app hasn't been connected
+to a model yet since you installed it. More in
+[Battery widget and Live Activity](widget-and-live-activity).
+
 ## No camera picture
 
 Only one phone or tablet can use the camera at a time. Close the app on any other device.
