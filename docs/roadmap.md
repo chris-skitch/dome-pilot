@@ -20,6 +20,8 @@ shape the order.
 - [Siri and Shortcuts](siri-and-shortcuts)
 - A demo mode, so you can try it without the model
 - No account, no ads, no tracking
+- **Open source:** the code is on [GitHub](https://github.com/chris-skitch/dome-pilot)
+  under the MIT licence, so anyone can see how it works, suggest fixes or build on it
 
 ## 🔜 Next: Dome Pilot 1.1
 
@@ -29,8 +31,6 @@ shape the order.
 - **Battery widget:** your model's battery on your Home Screen, and as a Live Activity
   while you drive
 - **Siri knows your model's name:** "Artoo's battery is at 92 percent"
-- **Open source:** the app's source code published on GitHub, so anyone can see how it
-  works, suggest fixes or build on it
 
 ## 🛠 Later: Dome Core and Dome Pilot 2.0
 
