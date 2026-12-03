@@ -22,7 +22,13 @@ final class AppModel {
     /// not be taken to mean "needs pairing again". Retried when the app comes back to the
     /// foreground.
     private(set) var identityIsTemporary = false
-    private(set) var units: [SavedUnit] { didSet { persistence.save(units, key: Persistence.Key.units) } }
+    private(set) var units: [SavedUnit] {
+        didSet {
+            persistence.save(units, key: Persistence.Key.units)
+            // Siri phrases can include a model's name; tell it when names change.
+            if units.map(\.name) != oldValue.map(\.name) { DomePilotShortcuts.updateAppShortcutParameters() }
+        }
+    }
     var sequences: [SavedSequence] { didSet { persistence.save(sequences, key: Persistence.Key.sequences) } }
     var bindings: ControllerBindings { didSet { persistence.save(bindings, key: Persistence.Key.bindings) } }
     var settings: AppSettings {
@@ -50,6 +56,8 @@ final class AppModel {
     /// The unit behind "Try the demo". Created on first use.
     @ObservationIgnored private var demoUnit: DemoUnit?
     @ObservationIgnored private let persistence: Persistence
+    /// Battery widget and connection Live Activity.
+    @ObservationIgnored private let batteryReporter = BatteryReporter()
     @ObservationIgnored private let manualSource = ManualUnitSource()
     @ObservationIgnored private let liveHosts = LatestValue<Set<String>>([])
     @ObservationIgnored private var scanTask: Task<Void, Never>?
@@ -98,6 +106,8 @@ final class AppModel {
         }
 
         Self.current = self
+        // Model names in Siri phrases come from `units`, which only `current` can answer.
+        DomePilotShortcuts.updateAppShortcutParameters()
         DemoCamera.showsFrameCounter.set(false)
         if environment.isSimulated, environment.skipOnboarding, let simulatedUnit {
             let unit = SavedUnit(uuid: simulatedUnit.beacon.uuid, name: simulatedUnit.beacon.name,
@@ -318,6 +328,7 @@ final class AppModel {
         if !unit.isDemo { settings.lastUnitUUID = unit.uuid }
         connection.start()
         startFollowing(connection)
+        batteryReporter.watch(connection)
     }
 
     /// Connects to the built-in demo model. Nothing leaves the device.
@@ -332,6 +343,7 @@ final class AppModel {
         active = nil
         stopFollowing()
         liveHosts.set([])
+        await batteryReporter.ended(connection)
         await connection.shutDown()
         if !environment.isSimulated, !connection.isDemo,
            connection.unit.lastHost == ProtocolConstants.directModeHost {

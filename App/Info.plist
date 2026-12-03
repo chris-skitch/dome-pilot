@@ -33,6 +33,8 @@
 	<string>Dome Pilot looks for your model on your Wi-Fi network and connects to it directly. Nothing leaves your network.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
 	<string>Dome Pilot saves the photos and videos you take through your model's camera to your photo library.</string>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
 	<key>UILaunchScreen</key>
 	<dict/>
 	<key>UISupportedInterfaceOrientations</key>
