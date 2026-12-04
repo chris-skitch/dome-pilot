@@ -11,13 +11,37 @@ the app is installed, its shortcuts are ready.
 
 | Shortcut | What it does | Try saying |
 |---|---|---|
-| Play a sound | Plays one of your model's sounds | "Play Yes! with Dome Pilot" or "Make a sound with Dome Pilot" |
-| Run an action | An arm, a shake of the head, a light, a display or a projector | "Run Shake head with Dome Pilot" |
-| Run a sequence | Runs one of your saved sequences | "Run a sequence with Dome Pilot" |
-| <img src="images/icons/stop.svg" width="18" height="18" alt="" style="vertical-align: middle"> Stop | Stops your model straight away | "Stop my model with Dome Pilot" |
-| <img src="images/icons/battery.svg" width="18" height="18" alt="" style="vertical-align: middle"> Check battery | Tells you how much battery is left | "How is my model's battery in Dome Pilot" |
+| Play a sound | Plays one of your model's sounds | "Play Yes! with Dome Pilot", "Tell Dome Pilot to play Giggle" or "Make a sound with Dome Pilot" |
+| Run an action | An arm, a shake of the head, a light, a display or a projector | "Run Shake head with Dome Pilot" or "Tell Dome Pilot to flash the front light" |
+| Run a sequence | Runs one of your saved sequences | "Run a sequence with Dome Pilot" or "Tell Dome Pilot to run a sequence" |
+| <img src="images/icons/stop.svg" width="18" height="18" alt="" style="vertical-align: middle"> Stop | Stops your model straight away | "Stop my model with Dome Pilot" or "Tell Dome Pilot to stop" |
+| <img src="images/icons/battery.svg" width="18" height="18" alt="" style="vertical-align: middle"> Check battery | Tells you how much battery is left | "How is my model's battery in Dome Pilot" or "Check the battery on Artoo in Dome Pilot" |
 
 If you don't name a sound, action or sequence, Siri asks which one you mean.
+
+Siri uses your model's name in its answers, for example "Artoo's battery is at 92
+percent." If you have more than one model, say its name to pick it: "Stop Artoo with
+Dome Pilot".
+
+## Other words Siri understands
+
+*New in Dome Pilot 1.1.* You don't have to use the exact names from the app. For example:
+
+| Say | For |
+|---|---|
+| "laugh" or "chuckle" | Giggle |
+| "cheer" or "celebrate" | Whoop |
+| "sad" or "cry" | Upset |
+| "hello" or "hi" | Hello? |
+| "surprised" | Three-note surprise |
+| "chirp" or "be happy" | Three happy chirps |
+| "siren" | Alarm |
+| "light show" | Long display |
+| "flash the front light" | Front light |
+| "the prop arm" or "the utility arm" | Prop arm, Utility arm |
+
+Siri keeps phrases that start with "Do" for itself instead of passing them to Dome Pilot,
+so start with "Play", "Run", "Tell Dome Pilot to" or "Use Dome Pilot to".
 
 ## Before you start
 

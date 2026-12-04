@@ -10,27 +10,31 @@ nothing here has a date. If something matters to you, say so on
 [GitHub](https://github.com/chris-skitch/dome-pilot/issues/new/choose): it really does
 shape the order.
 
-## ✅ Available now: Dome Pilot 1.0
+## ✅ Available now: Dome Pilot 1.1
 
 - Drive with an on-screen joystick or a game controller
 - Live camera, photos and video
 - Every built-in sound, action and routine
 - Your own sequences, shareable as files
 - Home Wi-Fi or a direct connection, with step-by-step set-up
-- [Siri and Shortcuts](siri-and-shortcuts)
+- [Siri and Shortcuts](siri-and-shortcuts), which knows your model's name: "Artoo's
+  battery is at 92 percent"
 - A demo mode, so you can try it without the model
 - No account, no ads, no tracking
 - **Open source:** the code is on [GitHub](https://github.com/chris-skitch/dome-pilot)
   under the MIT licence, so anyone can see how it works, suggest fixes or build on it
 
-## 🔜 Next: Dome Pilot 1.1
+New in 1.1:
 
-- **Fixes** from your reports
 - **Faster finding:** the app spots your model almost instantly, without searching the
   whole network
-- **Battery widget:** your model's battery on your Home Screen, and as a Live Activity
-  while you drive
-- **Siri knows your model's name:** "Artoo's battery is at 92 percent"
+- **[Battery widget and Live Activity](widget-and-live-activity):** your model's battery
+  on your Home Screen and Lock Screen, and in the Dynamic Island while you drive
+- **More ways to ask Siri,** including everyday words for sounds and actions
+- **Fixes** from your reports
+
+What changed in each version is in the
+[changelog](https://github.com/chris-skitch/dome-pilot/blob/main/CHANGELOG.md).
 
 ## 🛠 Later: Dome Core and Dome Pilot 2.0
 
