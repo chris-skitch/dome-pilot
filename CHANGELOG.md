@@ -3,7 +3,7 @@
 What changed in each version of Dome Pilot. Dates are when the version reached the App
 Store.
 
-## 1.1.0 (not released yet)
+## 1.1.0 (4 December 2026)
 
 ### New
 

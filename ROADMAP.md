@@ -5,7 +5,7 @@
 Find and pair, drive, dome, camera, sounds, actions, sequences, game controllers, Siri
 and Shortcuts, and a pretend model.
 
-## 1.1 (in progress)
+## 1.1 (App Store, December 2026)
 
 - **Faster discovery:** listens for the model's own broadcast (with Apple's multicast
   networking entitlement), with the subnet sweep and manual address as the fallback.

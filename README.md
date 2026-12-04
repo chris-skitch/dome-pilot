@@ -48,7 +48,7 @@ string them together into sequences.
   "Check the battery on Artoo in Dome Pilot".
 - A pretend model, so the whole app can be tried without one.
 
-New in 1.1 (coming soon): a battery widget for the Home Screen and Lock Screen, and a
+New in 1.1: a battery widget for the Home Screen and Lock Screen, and a
 Live Activity in the Dynamic Island and on the Lock Screen while you're connected.
 
 <p>
